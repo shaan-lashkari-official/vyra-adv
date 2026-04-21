@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import VideoBanner from "@/components/VideoBanner";
 import About from "@/components/About";
 import Team from "@/components/Team";
 import Specs from "@/components/Specs";
@@ -17,6 +18,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <VideoBanner />
         <About />
         <Team />
         <Specs />
