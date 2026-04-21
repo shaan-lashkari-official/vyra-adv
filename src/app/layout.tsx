@@ -32,6 +32,13 @@ export const metadata: Metadata = {
     description:
       "An AI-powered fully autonomous 4WD robot built by two teenagers. 8 months. 33 chassis iterations. Rs. 3,25,000 in prize money.",
     type: "website",
+    siteName: "VYRA.ADV",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "VYRA.ADV — 3rd Place at Robofest Gujarat 5.0",
+    description:
+      "An AI-powered fully autonomous 4WD robot built by two teenagers. 8 months. Rs. 3,25,000 in prize money.",
   },
 };
 
